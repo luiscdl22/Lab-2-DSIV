@@ -16,7 +16,7 @@ namespace Lab_2_DSIV
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new FormEntrada());
         }
     }
 }

@@ -10,11 +10,19 @@ using System.Windows.Forms;
 
 namespace Lab_2_DSIV
 {
-    public partial class Form1 : Form
+    public partial class FormEntrada : Form
     {
-        public Form1()
+        public FormEntrada()
         {
             InitializeComponent();
+        }
+
+        private void btnCalcular_Click(object sender, EventArgs e)
+        {
+            string nombre = txtNombre.Text;
+            string cedula = txtCedula.Text;
+            double salario = Convert.ToDouble(txtSalario.Text);
+
         }
     }
 }
