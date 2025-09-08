@@ -24,5 +24,15 @@ namespace Lab_2_DSIV
             double salario = Convert.ToDouble(txtSalario.Text);
 
         }
+
+        private void FormEntrada_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtCedula_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
