@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormResultados));
             this.lblTituloRes = new System.Windows.Forms.Label();
             this.lblEmpleadoCaption = new System.Windows.Forms.Label();
             this.lblCedulaCaption = new System.Windows.Forms.Label();
@@ -41,6 +43,7 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.SuspendLayout();
             // 
             // lblTituloRes
@@ -49,7 +52,7 @@
             this.lblTituloRes.Font = new System.Drawing.Font("Segoe UI", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTituloRes.Location = new System.Drawing.Point(50, 30);
             this.lblTituloRes.Name = "lblTituloRes";
-            this.lblTituloRes.Size = new System.Drawing.Size(372, 46);
+            this.lblTituloRes.Size = new System.Drawing.Size(362, 45);
             this.lblTituloRes.TabIndex = 0;
             this.lblTituloRes.Text = "Resultados del cálculo";
             // 
@@ -174,6 +177,12 @@
             this.label6.TabIndex = 12;
             this.label6.Text = "Salario neto mensual:";
             // 
+            // imageList1
+            // 
+            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
+            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
+            this.imageList1.Images.SetKeyName(0, "LOGO DE LA UTP XD.png");
+            // 
             // FormResultados
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -215,5 +224,6 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.ImageList imageList1;
     }
 }

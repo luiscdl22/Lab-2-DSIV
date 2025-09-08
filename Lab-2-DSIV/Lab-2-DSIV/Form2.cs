@@ -12,11 +12,17 @@ namespace Lab_2_DSIV
 {
     public partial class FormResultados : Form
     {
-        public FormResultados()
+        public FormResultados(string Nombre, string Cedula, double Salario)
         {
             InitializeComponent();
+            CalcularISR (Nombre , Cedula, Salario);
         }
 
+           void CalcularISR (string Nombre, string Cedula, double Salario)
+        {
+            double SeguroSocial = CalcularSeguroSocial ( Salario );
+            double 
+        }
         private void lblSECaption_Click(object sender, EventArgs e)
         {
 
