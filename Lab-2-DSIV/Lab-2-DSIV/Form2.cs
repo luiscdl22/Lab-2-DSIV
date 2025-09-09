@@ -40,7 +40,7 @@ namespace Lab_2_DSIV
             }
             else
             {
-                ISRAnual = 5850 + (IngresoAnual - 50000) * 0.25; //seria el 25% exento de 58,50
+                ISRAnual = 5850 + (IngresoAnual - 50000) * 0.25; //El 25% exento de 50000
             }
             double ISRMensual = ISRAnual / 12;
             double SalarioNeto = Salario - ISRMensual - SeguroSocial - SeguroEducativo;
