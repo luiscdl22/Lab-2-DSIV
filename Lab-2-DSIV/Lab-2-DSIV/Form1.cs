@@ -1,4 +1,7 @@
-﻿using System;
+﻿//Integrantes del proyecto Luis Deleon 3-750-2425
+//                       Traly Amaro E-8-215994
+//Grupo:1GS123
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +11,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-//ESTUDIANTES: AMARO Y D.LEON
+
 namespace Lab_2_DSIV
 {
     public partial class FormEntrada : Form
@@ -23,8 +26,24 @@ namespace Lab_2_DSIV
         {
             string nombre = txtNombre.Text;
             string cedula = txtCedula.Text;
-            double salario = Convert.ToDouble(txtSalario.Text);
+            double salario;
 
+            //Para verificar que el salario sea un numero (No texto psss..)
+            bool esNumero = double.TryParse(txtSalario.Text, out salario);
+            if (!esNumero)
+            {
+                MessageBox.Show ("Ingrese un numero valido");
+                return;
+            }
+            // Verifica que el salario no sea negativo
+            if (salario < 0)
+            {
+                MessageBox.Show("El salario no puede ser negativo");
+                return;
+            }
+            // Si pasa todas las validaciones, se crea el formulario de resultados
+            FormResultados formR = new FormResultados(nombre, cedula, salario);
+            formR.Show();
         }
 
         private void FormEntrada_Load(object sender, EventArgs e)
